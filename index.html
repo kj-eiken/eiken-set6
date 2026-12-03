@@ -1372,7 +1372,7 @@ function startListening(part){
   document.getElementById('lis-quiz').style.display='block';
   document.getElementById('lis-result').style.display='none';
   // introアナウンス再生
-  const introMap={1:'https://raw.githubusercontent.com/kj-eiken/eiken-set6/main/Set6_P1_intro.mp3',2:'https://raw.githubusercontent.com/kj-eiken/eiken-set6/main/Set6_P2_intro.mp3',3:'https://raw.githubusercontent.com/kj-eiken/eiken-set6/main/Set6_P3_intro.mp3'};
+  const introMap={1:'https://raw.githubusercontent.com/kj-eiken/eiken-audio6/main/Set6_P1_intro.m4a',2:'https://raw.githubusercontent.com/kj-eiken/eiken-audio6/main/Set6_P2_intro.m4a',3:'https://raw.githubusercontent.com/kj-eiken/eiken-audio6/main/Set6_P3_intro.m4a'};
   const introSrc=introMap[part];
   if(introSrc){
     if(currentAudio){currentAudio.pause();currentAudio=null;}
@@ -1543,7 +1543,7 @@ function lisNext(){
     const isLastPart=(lisRange[1]===LIS_Q.length-1);
     if(isLastPart){
       if(currentAudio){currentAudio.pause();currentAudio=null;}
-      const endingAudio=new Audio('https://raw.githubusercontent.com/kj-eiken/eiken-set6/main/Set6_ending.mp3');
+      const endingAudio=new Audio('https://raw.githubusercontent.com/kj-eiken/eiken-audio6/main/Set6_ending.m4a');
       let endingDone=false;
       const finishEnding=()=>{if(endingDone)return;endingDone=true;currentAudio=null;showLisPartResult();};
       endingAudio.onended=finishEnding;
