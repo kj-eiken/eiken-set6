@@ -496,7 +496,7 @@ button ruby rt{color:inherit}
       <label class="login-label">🔢 <ruby>生徒番号<rt>せいとばんごう</rt></ruby>（8<ruby>桁<rt>けた</rt></ruby>）</label>
       <input type="text" id="login-id" class="login-input" placeholder="例：00000001" maxlength="8" autocomplete="off">
       <label class="login-label">👤 <ruby>氏名<rt>しめい</rt></ruby></label>
-      <input type="text" id="login-name" class="login-input" placeholder="氏名を入力" autocomplete="off"
+      <input type="text" id="login-name" class="login-input" placeholder="しめいをいれてください" autocomplete="off"
         onkeydown="if(event.key==='Enter')doLogin()">
       <button class="login-btn" onclick="doLogin()">ログイン</button>
       <div class="login-error" id="login-error">⚠️ <ruby>生徒番号<rt>せいとばんごう</rt></ruby>または<ruby>氏名<rt>しめい</rt></ruby>が<ruby>正<rt>ただ</rt></ruby>しくありません。</div>
@@ -918,7 +918,7 @@ button ruby rt{color:inherit}
         <p>Hi, Alex!</p><p>Thank you for your e-mail.</p>
         <div style="position:relative;width:8cm;min-height:14cm;border:1.5px solid #999;margin:0.5rem 0;background:#fff;overflow:hidden;">
           <div style="position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;"><div style="height:100%;background-image:repeating-linear-gradient(to bottom,transparent,transparent calc(100%/15 - 1px),#d0cdc7 calc(100%/15 - 1px),#d0cdc7 calc(100%/15));"></div></div>
-          <textarea id="q5-textarea" style="position:relative;z-index:1;width:100%;min-height:14cm;border:none;background:transparent;padding:calc(100%/15/2 - 0.5em) 0.5rem 0;font-size:14px;line-height:calc(14cm/15);font-family:'Helvetica Neue',Arial,sans-serif;resize:none;outline:none;box-sizing:border-box;" placeholder="ここに英文を入力してください。（40〜50語）" spellcheck="false"></textarea>
+          <textarea id="q5-textarea" style="position:relative;z-index:1;width:100%;min-height:14cm;border:none;background:transparent;padding:calc(100%/15/2 - 0.5em) 0.5rem 0;font-size:14px;line-height:calc(14cm/15);font-family:'Helvetica Neue',Arial,sans-serif;resize:none;outline:none;box-sizing:border-box;" placeholder="ここにえいぶんをかいてください。（40〜50ご）" spellcheck="false"></textarea>
         </div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:.3rem;">
           <span style="font-size:11px;color:var(--hint);"><ruby>解答欄<rt>かいとうらん</rt></ruby>：<ruby>横<rt>よこ</rt></ruby>8cm × <ruby>縦<rt>たて</rt></ruby>14cm</span>
@@ -980,7 +980,7 @@ button ruby rt{color:inherit}
   <div id="panel6-type">
     <div style="position:relative;width:11cm;min-height:14cm;border:1.5px solid #999;margin:0.5rem 0;background:#fff;overflow:hidden;">
       <div style="position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;"><div style="height:100%;background-image:repeating-linear-gradient(to bottom,transparent,transparent calc(100%/15 - 1px),#d0cdc7 calc(100%/15 - 1px),#d0cdc7 calc(100%/15));"></div></div>
-      <textarea id="q6-textarea" style="position:relative;z-index:1;width:100%;min-height:14cm;border:none;background:transparent;padding:calc(100%/15/2 - 0.5em) 0.5rem 0;font-size:14px;line-height:calc(14cm/15);font-family:'Helvetica Neue',Arial,sans-serif;resize:none;outline:none;box-sizing:border-box;" placeholder="ここに英文を入力してください。（50〜60語）" spellcheck="false"></textarea>
+      <textarea id="q6-textarea" style="position:relative;z-index:1;width:100%;min-height:14cm;border:none;background:transparent;padding:calc(100%/15/2 - 0.5em) 0.5rem 0;font-size:14px;line-height:calc(14cm/15);font-family:'Helvetica Neue',Arial,sans-serif;resize:none;outline:none;box-sizing:border-box;" placeholder="ここにえいぶんをかいてください。（50〜60ご）" spellcheck="false"></textarea>
     </div>
     <div style="display:flex;align-items:center;justify-content:space-between;margin-top:.3rem;margin-bottom:1rem;">
       <span style="font-size:11px;color:var(--hint);"><ruby>解答欄<rt>かいとうらん</rt></ruby>：<ruby>横<rt>よこ</rt></ruby>11cm × <ruby>縦<rt>たて</rt></ruby>14cm</span>
@@ -2596,7 +2596,7 @@ async function doLogin(){
   const btn=document.querySelector('.login-btn');
   const origHTML=btn.innerHTML;
   btn.disabled=true;
-  btn.innerHTML='<ruby>確認<rt>かくにん</rt></ruby>中…';
+  btn.innerHTML='<ruby>確認中<rt>かくにんちゅう</rt></ruby>…';
 
   function loginSuccess(email, isAdmin){
     setLsKeyForStudent(id);
